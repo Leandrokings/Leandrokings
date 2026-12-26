@@ -1,32 +1,47 @@
-# 👑 Leandro Kings
+<h1 align="center">👑 Leandro Kings</h1>
 
-🚜 **De dia no campo, de noite no game.**
+<p align="center">
+  <b>🚜 De dia no campo, de noite no game</b><br>
+  Streamer de simuladores e criador de ferramentas pra comunidade<br>
+  📍 Camaquã — Rio Grande do Sul, Brasil
+</p>
 
-Streamer de **Euro Truck Simulator 2**, **Farming Simulator 25** e **Dirt Town**.
-📺 Lives **sábado e domingo às 20h** — e criador de ferramentas pra comunidade de simuladores.
+<p align="center">
+  <a href="https://www.youtube.com/@KingsTV"><img src="https://img.shields.io/badge/YouTube-@KingsTV-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+  <a href="https://www.tiktok.com/@kings_leandro"><img src="https://img.shields.io/badge/TikTok-@kings__leandro-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"></a>
+  <a href="https://www.instagram.com/kings_leandro"><img src="https://img.shields.io/badge/Instagram-@kings__leandro-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://www.twitch.tv/leandro_kingstv"><img src="https://img.shields.io/badge/Twitch-leandro__kingstv-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch"></a>
+  <a href="https://kick.com/leandrokings"><img src="https://img.shields.io/badge/Kick-leandrokings-53FC18?style=for-the-badge&logo=kick&logoColor=black" alt="Kick"></a>
+</p>
 
----
-
-## 🎮 Meu projeto
-
-### [👑 Painel Kings — ETS2](https://github.com/Leandrokings/painel-kings-ets2)
-
-Ferramenta **gratuita** pro Euro Truck Simulator 2 (1.62): dinheiro, XP e garagens em 1 clique, direto no seu save — com backup automático.
-
-➡️ **[Baixar a versão mais recente](https://github.com/Leandrokings/painel-kings-ets2/releases/latest)**
-
----
-
-## 📺 Onde me encontrar
-
-- 🎥 YouTube: [@KingsTV](https://www.youtube.com/@KingsTV)
-- 📷 Instagram de jogos: [@kings_leandro](https://www.instagram.com/kings_leandro)
-- 🎵 TikTok: [@kings_leandro](https://www.tiktok.com/@kings_leandro)
-- 🟢 Kick: [leandrokings](https://kick.com/leandrokings)
-- 🟣 Twitch: [leandro_kingstv](https://www.twitch.tv/leandro_kingstv)
-- 🔗 Todos os links: [linktr.ee/LeandroKings](https://linktr.ee/LeandroKings)
-- ❤️ Donate: [livepix.gg/leandrokings](https://livepix.gg/leandrokings)
+<p align="center">
+  🕗 <b>Lives sábado e domingo às 20h</b> — Euro Truck Simulator 2 • Farming Simulator 25 • Dirt Town<br>
+  🔗 Todos os meus links: <a href="https://linktr.ee/LeandroKings">linktr.ee/LeandroKings</a> • ❤️ Donate: <a href="https://livepix.gg/leandrokings">livepix.gg/leandrokings</a>
+</p>
 
 ---
 
-📍 Camaquã — Rio Grande do Sul, Brasil
+## 👑 Meu projeto: Painel Kings — ETS2
+
+Ferramenta **gratuita** pro **Euro Truck Simulator 2 (versão 1.62)** que edita seu save em 1 clique — direto no Windows, em português e com **backup automático** antes de cada alteração:
+
+- 💰 Dinheiro: +100 mil, +1 milhão ou o valor que você quiser
+- ⭐ XP e habilidades no máximo (nível 150) — caminhão e ônibus (DLC Coaches)
+- 🏢 Todas as garagens compradas e grandes (5 vagas)
+- 🗺️ Mapa 100% descoberto
+
+<p align="center">
+  <a href="https://github.com/Leandrokings/painel-kings-ets2/releases/latest"><img src="https://img.shields.io/badge/⬇️_BAIXAR_O_PAINEL_KINGS-grátis-2ea44f?style=for-the-badge" alt="Baixar o Painel Kings"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Leandrokings/painel-kings-ets2">➡️ Ver o projeto completo aqui no GitHub</a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Leandrokings&show_icons=true&locale=pt-br&title_color=F2C230&icon_color=F2C230&text_color=FFFFFF&bg_color=17181C&border_color=F2C230" alt="Estatísticas do GitHub de Leandro Kings">
+</p>
+
+<p align="center"><i>Feito com 👑 em Camaquã-RS</i></p>

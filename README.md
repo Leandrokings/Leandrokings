@@ -31,7 +31,7 @@ Ferramenta **gratuita** pro **Euro Truck Simulator 2 (versão 1.62)** que edita 
 - 🗺️ Mapa 100% descoberto
 
 <p align="center">
-  <a href="https://github.com/Leandrokings/painel-kings-ets2/releases/latest"><img src="https://img.shields.io/badge/⬇️_BAIXAR_O_PAINEL_KINGS-grátis-2ea44f?style=for-the-badge" alt="Baixar o Painel Kings"></a>
+  <a href="https://github.com/Leandrokings/painel-kings-ets2/releases/download/v1.1/PainelKingsETS2-v1.1.zip"><img src="https://img.shields.io/badge/⬇️_BAIXAR_O_PAINEL_KINGS-grátis-2ea44f?style=for-the-badge" alt="Baixar o Painel Kings"></a>
 </p>
 
 <p align="center">

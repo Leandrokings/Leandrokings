@@ -40,6 +40,25 @@ Ferramenta **gratuita** pro **Euro Truck Simulator 2 (versão 1.62)** que edita 
 
 ---
 
+## 🚛 Telemetria Kings — ETS2
+
+Telemetria **ao vivo e gratuita** pro **Euro Truck Simulator 2**: painel visual responsivo, **Nota do Frete** estilo documento com o **lucro estimado** da entrega (descontando dano, diesel e pedágios) e **recibo salvo** no fim de cada frete:
+
+- 📊 Velocidade, RPM, marcha, combustível e consumo em tempo real
+- 📋 Nota do Frete com lucro por km e por hora + alerta de risco de atraso
+- 🧾 Recibo com carimbo de ENTREGUE e histórico dos fretes
+- 🔧 Dano do caminhão por parte, visível mesmo sem frete
+
+<p align="center">
+  <a href="https://github.com/Leandrokings/telemetria-kings-ets2/releases/download/v1.0/telemetria-ets2-pronto.zip"><img src="https://img.shields.io/badge/⬇️_BAIXAR_A_TELEMETRIA_KINGS-grátis-2ea44f?style=for-the-badge" alt="Baixar a Telemetria Kings"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Leandrokings/telemetria-kings-ets2">➡️ Ver o projeto completo aqui no GitHub</a>
+</p>
+
+---
+
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Leandrokings&show_icons=true&locale=pt-br&title_color=F2C230&icon_color=F2C230&text_color=FFFFFF&bg_color=17181C&border_color=F2C230" alt="Estatísticas do GitHub de Leandro Kings">
 </p>
